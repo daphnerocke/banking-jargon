@@ -1,6 +1,6 @@
 # JargonTax 🧾
 
-A lighthearted B2B banking jargon auditor. Paste a URL, get roasted.
+A lighthearted B2B banking jargon auditor. Paste a URL, get roasted!
 
 Built with plain HTML/CSS/JS + a Vercel Edge Function proxy to keep your Anthropic API key secure.
 
